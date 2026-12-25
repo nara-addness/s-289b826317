@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 260">
+  <ellipse cx="120" cy="250" rx="78" ry="9" fill="#000" opacity=".08"/>
+  <path d="M196 214c26-6 34-30 22-44" fill="none" stroke="#F2A044" stroke-width="16" stroke-linecap="round"/>
+  <path d="M196 214c26-6 34-30 22-44" fill="none" stroke="#D17A22" stroke-width="2" stroke-linecap="round" opacity=".0"/>
+  <path d="M58 72 L52 22 Q54 14 62 18 L98 44 Z" fill="#F2A044"/>
+  <path d="M182 72 L188 22 Q186 14 178 18 L142 44 Z" fill="#F2A044"/>
+  <path d="M64 58 L60 30 L86 48 Z" fill="#E0892C"/>
+  <path d="M176 58 L180 30 L154 48 Z" fill="#E0892C"/>
+  <path d="M120 40c-56 0-82 30-82 74c0 26 2 44 2 64c0 42 32 66 80 66s80-24 80-66c0-20 2-38 2-64c0-44-26-74-82-74z" fill="#F2A044"/>
+  <path d="M92 214v28M120 216v28M148 214v28" stroke="#D17A22" stroke-width="2.4" stroke-linecap="round" opacity=".55"/>
+  <path d="M70 240q50 10 100 0" fill="none" stroke="#D17A22" stroke-width="2.4" opacity=".4"/>
+  <g stroke="#D17A22" stroke-width="1.6" stroke-linecap="round" opacity=".7"><path d="M60 104l-22-4M60 112l-22 3"/><path d="M180 104l22-4M180 112l22 3"/></g>
+  <path d="M116 108h8l-4 4z" fill="#3a2a20"/><circle cx="90" cy="94" r="19" fill="#fff"/><circle cx="150" cy="94" r="19" fill="#fff"/>
+  <circle cx="96" cy="86" r="13" fill="#1d1b1f"/><circle cx="152" cy="86" r="13" fill="#1d1b1f"/>
+  <circle cx="100" cy="81" r="4.5" fill="#fff"/><circle cx="156" cy="81" r="4.5" fill="#fff"/>
+  <circle cx="90" cy="94" r="19" fill="none" stroke="#D17A22" stroke-width="2"/><circle cx="150" cy="94" r="19" fill="none" stroke="#D17A22" stroke-width="2"/><path d="M110 120q3-4 6 0t6 0t6 0t6 0" fill="none" stroke="#3a2a20" stroke-width="2.4" stroke-linecap="round"/><path d="M52 146c-14 8-18 28-6 34c10 5 20-6 22-24" fill="#F2A044" stroke="#D17A22" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M164 152c6-14 0-30-14-34c-12-2-18 10-12 18c4 6 10 6 14 4" fill="#F2A044" stroke="#D17A22" stroke-width="2.4" stroke-linejoin="round"/><g font-family="Poppins,Arial,sans-serif" font-weight="800" fill="#1E5BFF"><text x="196" y="56" font-size="46" transform="rotate(14 196 56)">?</text><text x="20" y="40" font-size="34" transform="rotate(-14 20 40)">?</text><text x="214" y="104" font-size="26" opacity=".7">?</text></g>
+  <path d="M184 64q6 10 0 18q-6-8 0-18z" fill="#7FC4FF" opacity=".9"/></svg>
