@@ -2180,9 +2180,6 @@ html:not(.show-check) .c6-verify,html:not(.show-check) .c1-verify,html:not(.show
 
 /* c1 */
 /* Per-page details extend the shared motion vocabulary. */
-SP.anim('c1-03', (tl, el) => {
-  tl.from(el.querySelector('.promise-stat'), {opacity:0, y:20, duration:.8}, .2);
-});
 SP.anim('c1-10', (tl, el) => {
   tl.from(el.querySelectorAll('.person:not(:last-child)'), {backgroundColor:'#dbe0e9', stagger:.085, duration:.25}, .3);
   tl.from(el.querySelector('.result-photo'), {x:40, opacity:0, duration:1.2}, .3);
